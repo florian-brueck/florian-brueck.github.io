@@ -6,21 +6,15 @@ author_profile: true
 <!--- layout: archive --->
 
 ## Ongoing research projects
-
-+ Graphical models for stable processes, joint work with [Sebastian Engelke](http://www.sengelke.com/) and [Stanislav Volgushev](https://utstat.toronto.edu/stanislav/)
-+ Asymptotic distribution and bootstrap of Kernel-Stein-discrepancy estimators, joint work with [Aleksey Min](https://www.math.cit.tum.de/mathfinance/personen/professorinnen-und-professoren/aleksey-min/)  and Veronika Reimoser
 + Generative neural networks for Lévy processes, joint work with [Dominik de Witte](https://www.math.cit.tum.de/mathfinance/personen/doktorandinnen-und-postdocs/dominik-de-witte/)
 
 ## Preprints
-
-+ [*Composite goodness-of-fit test with the Kernel Stein Discrepancy and a bootstrap for degenerate U-statistics with estimated parameters*](https://arxiv.org/abs/2510.22792)
-+  [*Infinitely divisible priors for multivariate survival functions*](https://arxiv.org/abs/2502.09162), submitted
-
-
++ Graph structure learning for stable processes(https://arxiv.org/abs/2601.06264), joint work with [Sebastian Engelke](http://www.sengelke.com/) and [Stanislav Volgushev](https://utstat.toronto.edu/stanislav/)
 
 ## Published papers
-
-+ [*Distribution free MMD tests for model selection with estimated parameters*](https://arxiv.org/abs/2305.07549), Journal of Machine Learning Research, forthcoming, 
++  [*Infinitely divisible priors for multivariate survival functions*](https://arxiv.org/abs/2502.09162), The Annals of Statistics, to appear
++ [*Composite goodness-of-fit test with the Kernel Stein Discrepancy and a bootstrap for degenerate U-statistics with estimated parameters*](https://onlinelibrary.wiley.com/doi/10.1002/sta4.70182), Stat, 2026, joint work with Veronika Reimoser and Fabian Baier 
++[*Distribution free MMD tests for model selection with estimated parameters*](https://jmlr.org/papers/v26/23-1199.html), Journal of Machine Learning Research, 2025, 
 joint work with [Jean-David Fermanian](https://sites.google.com/view/jdfermanian) and [Aleksey Min](https://www.math.cit.tum.de/mathfinance/personen/professorinnen-und-professoren/aleksey-min/) 
 + [*Generative neural networks for characteristic functions*](https://doi.org/10.1080/10618600.2025.2455135), Journal of Computational and Graphical Statistics, 2025
 + [*Exact simulation of continuous max-id processes with applications to exchangeable max-id sequences*](https://doi.org/10.1016/j.jmva.2022.105117), Journal of Multivariate Analysis, 2023

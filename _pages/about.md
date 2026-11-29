@@ -22,7 +22,8 @@ I obtained my Doctorate from the Techical University of Munich under the supervi
 
 
 ## News 
-
++ My long term project [*Infinitely divisible priors for multivariate survival functions*](https://arxiv.org/abs/2502.09162) has been accepted in The Annals of Statistics!
++ Our paper [*Composite goodness-of-fit test with the Kernel Stein Discrepancy and a bootstrap for degenerate U-statistics with estimated parameters*](https://onlinelibrary.wiley.com/doi/10.1002/sta4.70182) was accepted for publication (10.10.2026)
 + There is a new preprint on *Graph structure learning for stable processes* (12.01.2026)
 + I have started my new job as a quantitative researcher at White Oak (17.11.2025)
 + There is a new [preprint](https://arxiv.org/abs/2510.22792) *KSD based composite goodness of fit tests and bootstrapping of degenerate U-statistics* (26.10.2025)
